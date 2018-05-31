@@ -19,7 +19,7 @@ _conn.registerTable(data, tname, sname, cols=[], options={})
         be already existing)
     cols : list (optional, default is [])
         list of columns to register, allows registering only a subset of the arrays
-        in the data dictionnary, and allows specifying the columns order
+        in the data dictionary, and allows specifying the columns order,
         values must be strings and must also appear as keys in data
     options : dictionary (optional, default is {})
         additional options to give, keys must be column names (str) and values one
