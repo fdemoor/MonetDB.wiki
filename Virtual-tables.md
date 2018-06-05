@@ -65,7 +65,7 @@ _conn.persistColumn(tname, sname, cname, reload=False)
     """
 ```
 
-## How to enable lazy string conversion (Experimental feature)
+## How to enable lazy string conversion
 
 ```bash
 $ ./monetdb set embedpy_lazy_virt=<true|false> <database_name>
